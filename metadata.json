@@ -1,0 +1,6 @@
+{
+  "name": "Niramaya Hospital",
+  "description": "AI-powered multispecialty hospital website and management platform featuring online appointment booking, bilingual healthcare assistant, patient, doctor, and admin portals, and Google Sheets backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

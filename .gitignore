@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+server.js
+
+# Local persistent demo database & temporary cache
+data/
+.gmp_cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+*.log
+.DS_Store
